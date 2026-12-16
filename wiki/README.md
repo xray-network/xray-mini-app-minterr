@@ -15,6 +15,6 @@ npm run build --workspaces=false
 npm run deploy --workspaces=false
 ```
 
-Development and preview use port 10021. The `wiki-mini-apps-minterr-docs` Worker serves `build/mini-apps/minterr`
+Development and preview use port 10021. The `wiki-xray-mini-app-minterr-docs` Worker serves `build/mini-apps/minterr`
 through its exact path and wildcard route. Rspress builds with base `/mini-apps/minterr/`; Wrangler uploads
 `build/` so requests keep that prefix. The build does not deploy.

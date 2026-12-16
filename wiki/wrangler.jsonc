@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "wiki-mini-apps-minterr-docs",
+  "name": "wiki-xray-mini-app-minterr-docs",
   "compatibility_date": "2026-11-11",
   "workers_dev": false,
   "assets": {
