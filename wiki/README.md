@@ -1,6 +1,6 @@
 # Minterr documentation
 
-Public URL: https://wiki.xraynetwork.io/mini-apps/minterr/
+Public URL: https://wiki.xraynetwork.io/mini-apps/xray-minterr/
 
 This independent Rspress app uses the SPECTRE docs structure, theme, and animated hero.
 Only the hero placeholder is published. Existing reference source, where present, is retained outside the published routes.
@@ -15,6 +15,6 @@ npm run build --workspaces=false
 npm run deploy --workspaces=false
 ```
 
-Development and preview use port 10021. The `wiki-xray-mini-app-minterr-docs` Worker serves `build/mini-apps/minterr`
-through its exact path and wildcard route. Rspress builds with base `/mini-apps/minterr/`; Wrangler uploads
+Development and preview use port 10021. The `wiki-xray-mini-app-minterr-docs` Worker serves `build/mini-apps/xray-minterr`
+through its exact path and wildcard route. Rspress builds with base `/mini-apps/xray-minterr/`; Wrangler uploads
 `build/` so requests keep that prefix. The build does not deploy.

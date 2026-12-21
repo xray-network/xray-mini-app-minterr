@@ -6,7 +6,7 @@
   "type": "module",
   "packageManager": "npm@10.8.2",
   "description": "The home for minting in the XRAY mini-app ecosystem.",
-  "homepage": "https://wiki.xraynetwork.io/mini-apps/minterr/",
+  "homepage": "https://wiki.xraynetwork.io/mini-apps/xray-minterr/",
   "scripts": {
     "dev": "rspress dev --host 0.0.0.0 --port 10021",
     "build": "rspress build",
